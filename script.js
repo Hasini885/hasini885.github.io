@@ -35,7 +35,6 @@
 // Year
 const yr = new Date().getFullYear();
 document.getElementById("year").textContent = yr;
-document.getElementById("year2").textContent = yr;
 
 // ===== Sidebar collapse =====
 const collapseBtn = document.getElementById("collapse");
