@@ -490,3 +490,5 @@ body.flash-on [data-flashlight] { cursor: none; }
 .top-actions { display: flex; gap: 8px; align-items: center; }
 .flash-toggle { font-size: 14px; }
 .flash-toggle[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); }
+/* résumé + GitHub under the contact email (moved from the old side panel) */
+.contact-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
