@@ -492,3 +492,15 @@ body.flash-on [data-flashlight] { cursor: none; }
 .flash-toggle[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); }
 /* résumé + GitHub under the contact email (moved from the old side panel) */
 .contact-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+
+/* ===== Glass top bar: see-through and blurred, floating over the hero ===== */
+.topbar {
+  background: color-mix(in srgb, var(--bg) 40%, transparent);
+  -webkit-backdrop-filter: blur(16px) saturate(170%);
+  backdrop-filter: blur(16px) saturate(170%);
+  border-bottom: 1px solid color-mix(in srgb, var(--text) 10%, transparent);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.08), 0 8px 24px rgba(0,0,0,.12);
+}
+/* pull the hero up under the bar so the grid shows through the glass */
+.mat { margin-top: calc(-1 * var(--top)); height: 100vh; }
+@media (max-width: 900px) { .mat { height: calc(78vh + var(--top)); } }
