@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Caveat:wght@500;700&family=Instrument+Serif&family=Gochi+Hand&family=Unbounded:wght@500;600&display=swap" rel="stylesheet" />
-   <link rel="stylesheet" href="style.css?v=202612040200" />
+   <link rel="stylesheet" href="style.css?v=202612040300" />
 </head>
 <body class="intro-on">
   <!-- ===================== INTRO SPLASH ===================== -->
@@ -101,20 +101,6 @@
               </template>
             </article>
             <article class="card">
-              <div class="thumb" style="--a:#1e1b4b;--b:#a78bfa">🃏</div>
-              <div class="card-body">
-                <div class="row"><h3>Study Assistant</h3><span class="year">Gen AI · Web</span></div>
-                <p>Paste your notes, get AI flashcards and a quiz that re-tests what you got wrong. A tolerant JSON parser (4 fallback strategies) with self-repair, covered by 36 unit tests.</p>
-                <ul class="tags"><li>React</li><li>Express</li><li>Groq</li><li>Vercel</li></ul>
-                <div class="links"><a href="https://study-assistant-indol-pi.vercel.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/Hasini885/study-assistant" target="_blank" rel="noopener">Code ↗</a></div>
-              </div>
-              <template class="details">
-                <section><h4>The idea</h4><p>Paste your notes and get flashcards plus an adaptive quiz that keeps re-testing what you got wrong until you know it.</p></section>
-                <section><h4>How I built it</h4><p>Groq (Llama 3.3) generates the cards. Model output is often messy JSON, so I wrote a tolerant parser with 4 fallback strategies, shape repair and a self-repair retry.</p></section>
-                <section><h4>Results</h4><p>36 unit tests cover parsing and repair. The API key never reaches the browser: it lives in Vercel serverless functions with typed errors. Live on Vercel.</p></section>
-              </template>
-            </article>
-            <article class="card">
               <div class="thumb" style="--a:#052e16;--b:#86efac">🌳</div>
               <div class="card-body">
                 <div class="row"><h3>Forest Watch</h3><span class="year">ML · Geospatial</span></div>
@@ -182,6 +168,20 @@
                 <section><h4>The problem</h4><p>Classify mammograms as benign or malignant, as a computer-aided diagnosis aid, without relying on a black-box deep network.</p></section>
                 <section><h4>How I built it</h4><p>From raw DICOM to verdict with classical image processing: region-of-interest extraction, then handcrafted shape, intensity and GLCM texture features fed to a Random Forest.</p></section>
                 <section><h4>Dataset</h4><p>CBIS-DDSM from The Cancer Imaging Archive: 3,103 mammograms (2,458 train, 645 test), mass and calcification cases, CC and MLO views.</p></section>
+              </template>
+            </article>
+            <article class="card">
+              <div class="thumb" style="--a:#1e1b4b;--b:#a78bfa"><span class="live-badge" title="Live on Vercel"><i></i>Live</span>🃏</div>
+              <div class="card-body">
+                <div class="row"><h3>Study Assistant</h3><span class="year">Gen AI · Web</span></div>
+                <p>Paste your notes, get AI flashcards and a quiz that re-tests what you got wrong. A tolerant JSON parser (4 fallback strategies) with self-repair, covered by 36 unit tests.</p>
+                <ul class="tags"><li>React</li><li>Express</li><li>Groq</li><li>Vercel</li></ul>
+                <div class="links"><a href="https://study-assistant-indol-pi.vercel.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/Hasini885/study-assistant" target="_blank" rel="noopener">Code ↗</a></div>
+              </div>
+              <template class="details">
+                <section><h4>The idea</h4><p>Paste your notes and get flashcards plus an adaptive quiz that keeps re-testing what you got wrong until you know it.</p></section>
+                <section><h4>How I built it</h4><p>Groq (Llama 3.3) generates the cards. Model output is often messy JSON, so I wrote a tolerant parser with 4 fallback strategies, shape repair and a self-repair retry.</p></section>
+                <section><h4>Results</h4><p>36 unit tests cover parsing and repair. The API key never reaches the browser: it lives in Vercel serverless functions with typed errors. Live on Vercel.</p></section>
               </template>
             </article>
           </div>
