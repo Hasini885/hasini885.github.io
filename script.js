@@ -32,18 +32,6 @@
   ["wheel", "touchmove", "keydown"].forEach((ev) => window.addEventListener(ev, enter, { passive: true }));
 })();
 
-// Year
-const yr = new Date().getFullYear();
-document.getElementById("year").textContent = yr;
-
-// ===== Sidebar collapse =====
-const collapseBtn = document.getElementById("collapse");
-collapseBtn.addEventListener("click", () => {
-  const closed = document.body.classList.toggle("side-closed");
-  collapseBtn.textContent = closed ? "›" : "‹";
-  collapseBtn.setAttribute("aria-label", closed ? "Show sidebar" : "Hide sidebar");
-  setTimeout(() => window.dispatchEvent(new Event("resize")), 460);
-});
 
 // ===== Draggable polaroids on the mat (desktop / mouse) =====
 (() => {

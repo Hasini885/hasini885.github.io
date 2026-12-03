@@ -7,7 +7,7 @@
   --teal: #1b5a54;
   --mat: #2c5f58;
   --highlight: #efd960;
-  --side: 400px;
+  --side: 0px; /* side panel removed */
   --top: 46px;
   --radius: 14px;
   --sans: "Inter Tight", "Inter", system-ui, sans-serif;
