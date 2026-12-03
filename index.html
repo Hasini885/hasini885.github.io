@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Caveat:wght@500;700&family=Instrument+Serif&family=Gochi+Hand&family=Unbounded:wght@500;600&display=swap" rel="stylesheet" />
-   <link rel="stylesheet" href="style.css?v=202612040100" />
+   <link rel="stylesheet" href="style.css?v=202612040200" />
 </head>
 <body class="intro-on">
   <!-- ===================== INTRO SPLASH ===================== -->
@@ -73,6 +73,20 @@
         <div class="stage reveal" id="stage" tabindex="0" aria-roledescription="carousel" aria-label="Projects. Drag or use arrow keys to rotate.">
           <div class="ring" id="ring">
             <article class="card">
+              <div class="thumb"><span class="live-badge" title="Live and in use at cacompliancetool.com"><i></i>Live</span><img src="projects/complykit.jpg" alt="CA Compliance Tool home page" loading="lazy" draggable="false" /></div>
+              <div class="card-body">
+                <div class="row"><h3>CA Compliance Tool</h3><span class="year">Web · Gen AI</span></div>
+                <p>Compliance tracker for Indian CAs: calculates each company's filing due dates and extracts details from MCA PDFs with the Claude API and Zod schemas. 50+ test files.</p>
+                <ul class="tags"><li>Next.js</li><li>React</li><li>Claude API</li><li>Zod</li><li>Clerk</li></ul>
+                <div class="links"><a href="https://cacompliancetool.com" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/Hasini885/complykit" target="_blank" rel="noopener">Code ↗</a></div>
+              </div>
+              <template class="details">
+                <section><h4>The problem</h4><p>Chartered accountants in India track Companies Act filing deadlines (AOC-4, MGT-7, DIR-3 KYC and more) for dozens of companies by hand, in spreadsheets.</p></section>
+                <section><h4>How I built it</h4><p>Due dates are calculated from each company's own incorporation, AGM and financial-year details. Company and director details are pulled from MCA PDFs with the Claude API and Zod-schema structured output, with in-browser OCR for scanned files.</p></section>
+                <section><h4>Results</h4><p>Live at cacompliancetool.com with Clerk sign-in. Built with Claude Code guided by CLAUDE.md / AGENTS.md, and verified by 50+ test files.</p></section>
+              </template>
+            </article>
+            <article class="card">
               <div class="thumb" style="--a:#0f2f2c;--b:#5fc4b8">🛡️</div>
               <div class="card-body">
                 <div class="row"><h3>Sentinel</h3><span class="year">Gen AI · Agents</span></div>
@@ -84,20 +98,6 @@
                 <section><h4>The problem</h4><p>AI agents call real tools (sending emails, moving money, deleting data) with nobody checking first, and teams can't tell which features burn tokens without delivering value.</p></section>
                 <section><h4>How I built it</h4><p>An interception layer catches every tool call <b>before</b> it runs. Llama 3.3 70B on Groq returns strict JSON (risk, reason, feature tag), validated by Pydantic. A policy engine then executes, blocks or holds the action for human approval.</p></section>
                 <section><h4>Results</h4><p>15+ FastAPI endpoints. PostgreSQL with SQLAlchemy and 7 Alembic migrations, where audit rows commit in the same transaction as the change. A DeepEval + pytest regression suite re-runs on every prompt change. Next.js dashboard with JWT sessions and Playwright tests.</p></section>
-              </template>
-            </article>
-            <article class="card">
-              <div class="thumb"><img src="projects/complykit.jpg" alt="CA Compliance Tool home page" loading="lazy" draggable="false" /></div>
-              <div class="card-body">
-                <div class="row"><h3>CA Compliance Tool</h3><span class="year">Web · Gen AI</span></div>
-                <p>Compliance tracker for Indian CAs: calculates each company's filing due dates and extracts details from MCA PDFs with the Claude API and Zod schemas. 50+ test files.</p>
-                <ul class="tags"><li>Next.js</li><li>React</li><li>Claude API</li><li>Zod</li><li>Clerk</li></ul>
-                <div class="links"><a href="https://cacompliancetool.com" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/Hasini885/complykit" target="_blank" rel="noopener">Code ↗</a></div>
-              </div>
-              <template class="details">
-                <section><h4>The problem</h4><p>Chartered accountants in India track Companies Act filing deadlines (AOC-4, MGT-7, DIR-3 KYC and more) for dozens of companies by hand, in spreadsheets.</p></section>
-                <section><h4>How I built it</h4><p>Due dates are calculated from each company's own incorporation, AGM and financial-year details. Company and director details are pulled from MCA PDFs with the Claude API and Zod-schema structured output, with in-browser OCR for scanned files.</p></section>
-                <section><h4>Results</h4><p>Live at cacompliancetool.com with Clerk sign-in. Built with Claude Code guided by CLAUDE.md / AGENTS.md, and verified by 50+ test files.</p></section>
               </template>
             </article>
             <article class="card">
