@@ -327,8 +327,8 @@ main { padding: 0 clamp(16px, 4vw, 56px); }
 
 /* ===================== BIG SKILL CATEGORIES ===================== */
 main { container-type: inline-size; }
-.skill-list { border-bottom: 1px solid var(--line); }
-#certifications .skill-list { border-bottom: 0; }
+/* no bottom line: the next section's top border already divides them */
+.skill-list { border-bottom: 0; }
 .skill-row {
   display: grid; grid-template-columns: clamp(36px, 6cqw, 80px) 1fr; gap: 12px;
   padding: clamp(24px, 4cqw, 44px) 0; border-top: 1px solid var(--line);
