@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Caveat:wght@500;700&family=Instrument+Serif&family=Gochi+Hand&family=Unbounded:wght@500;600&display=swap" rel="stylesheet" />
-   <link rel="stylesheet" href="style.css?v=202612040300" />
+   <link rel="stylesheet" href="style.css?v=202612040400" />
 </head>
 <body class="intro-on">
   <!-- ===================== INTRO SPLASH ===================== -->
@@ -254,8 +254,48 @@
       <section id="about" class="section">
         <h2 class="label reveal"><span>🧑🏻‍💻</span>About Me</h2>
         <div class="about reveal">
-          <p class="lead">I build <em>AI that's actually useful</em>: LLM features that return reliable, validated output, on backends fast enough to trust.</p>
-          <p>I'm a final-year B.Tech CSE student at SRM University–AP. I build LLM-powered web apps and APIs in Python (FastAPI) and TypeScript (React, Next.js): hosted model APIs, tool calling, validated structured JSON output and eval suites for model output. I build with AI coding tools and verify what they produce with tests. I also spent a semester abroad at INTI International University in Malaysia.</p>
+          <div class="chat-app" id="aboutChat" aria-label="A short chat about me">
+            <header class="chat-top">
+              <span class="chat-avatar" aria-hidden="true">🧑🏻‍💻<i></i></span>
+              <div class="chat-who"><strong>Hasini</strong><span class="chat-status">online</span></div>
+              <span class="chat-icons" aria-hidden="true">📞 ⋯</span>
+            </header>
+            <div class="chat-body">
+              <p class="chat-day">Today</p>
+              <div class="msg you"><p>hey 👋 who's this?</p></div>
+              <div class="msg me"><p>Hasini! Final-year CSE student at SRM University–AP.</p></div>
+              <div class="msg me"><p>I design and build websites, like the one you're on right now, made from scratch in HTML, CSS &amp; JS ✨</p></div>
+              <div class="msg me"><p>And I build apps where an LLM does the thinking, while my code makes sure it <em>thinks straight</em> 🙂</p></div>
+
+              <div class="msg you"><p>wait, what does "thinks straight" mean?</p></div>
+              <div class="msg me"><p>Models are clever, but a little unreliable. So every answer comes back as JSON that's checked before anyone uses it,</p></div>
+              <div class="msg me"><p>risky tool calls wait until a human says yes,</p></div>
+              <div class="msg me"><p>and evals re-run on every prompt change, so I catch the bug before a user does.</p></div>
+
+              <div class="msg you"><p>ok, show me something real</p></div>
+              <div class="msg me"><p>🌳 A U-Net that finds cleared forest in Sentinel-2 satellite images, checked against an independent global dataset.</p></div>
+              <div class="msg me"><p>📡 A ConvLSTM I wrote from scratch that forecasts Milan's mobile traffic 10 minutes ahead, 9.8% better than the baseline.</p></div>
+              <div class="msg me"><p>🏠 A property-rental platform in React, Express and MongoDB, where owners and tenants handle leases and payments in one place.</p></div>
+              <div class="msg me"><p>📑 And a live compliance tool that works out filing deadlines for chartered accountants.</p></div>
+
+              <div class="msg you"><p>what's in your toolbox?</p></div>
+              <div class="msg me"><p>Python + FastAPI for the brains, TypeScript + React and Next.js for the face, PostgreSQL for the memory 🧠</p></div>
+
+              <div class="msg you"><p>do you let AI write your code?</p></div>
+              <div class="msg me"><p>All the time. But it never gets the last word. The tests do ✅</p></div>
+
+              <div class="msg you"><p>and life outside the terminal?</p></div>
+              <div class="msg me"><p>A semester studying in Malaysia at INTI International University 🌴</p></div>
+              <div class="msg me"><p>and a summer interning at Edunet Foundation, where I made APIs 25–30% faster ⚡</p></div>
+
+              <div class="msg you"><p>so… can we work together?</p></div>
+              <div class="msg me"><p>I'd love that! I'm looking for GenAI or full-stack roles 🚀 <a href="#contact">Say hi →</a></p></div>
+            </div>
+            <footer class="chat-input">
+              <span class="chat-field">Type a message…</span>
+              <a class="chat-send" href="mailto:hasinisaimaram@gmail.com" aria-label="Email Hasini">➤</a>
+            </footer>
+          </div>
           <div class="stats">
             <div><strong>8.57</strong><span>CGPA</span></div>
             <div><strong>98.4%</strong><span>Class XII</span></div>
@@ -295,5 +335,6 @@
   <script src="shatter.js?v=202612032100"></script>
   <script src="script.js?v=202612032300"></script>
   <script src="flashlight.js?v=202612031900"></script>
+  <script src="aboutchat.js?v=202612040400"></script>
 </body>
 </html>
