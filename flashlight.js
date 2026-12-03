@@ -41,6 +41,6 @@
       btn.title = on ? "Turn the lights on" : "Flashlight mode";
     }
   }
-  set(true);
+  set(false);   // off by default; visitors can turn it on with the 🔦 button
   if (btn) btn.addEventListener("click", () => set(!document.body.classList.contains("flash-on")));
 })();
