@@ -474,3 +474,19 @@ body.pop-open .ring .card { opacity: 0 !important; visibility: hidden; transitio
 .theme-toggle:hover { transform: rotate(25deg); }
 /* on phones the middle polaroid sits a little higher so it clears the name */
 @media (max-width: 900px) { .polaroid.mid { --y: 24% !important; } }
+
+/* ===== Flashlight mode: dark hero, light follows the cursor (flashlight.js) ===== */
+.flashlight {
+  position: absolute; inset: 0; z-index: 6; pointer-events: none;
+  background: radial-gradient(circle at var(--fx, 50%) var(--fy, 45%),
+    rgba(255, 244, 214, .06) 0, transparent 90px,
+    rgba(4, 7, 7, .55) 150px, rgba(4, 7, 7, .96) 260px);
+  opacity: 0; transition: opacity .5s ease;
+}
+body.flash-on .flashlight { opacity: 1; }
+body.flash-on [data-flashlight] { cursor: none; }
+.splash-inner, .splash-hint { z-index: 7; }
+.splash-inner { position: relative; }
+.top-actions { display: flex; gap: 8px; align-items: center; }
+.flash-toggle { font-size: 14px; }
+.flash-toggle[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); }

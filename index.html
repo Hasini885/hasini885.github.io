@@ -10,11 +10,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Caveat:wght@500;700&family=Instrument+Serif&family=Gochi+Hand&family=Unbounded:wght@500;600&display=swap" rel="stylesheet" />
   <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
-  <link rel="stylesheet" href="style.css?v=202612031200" />
+  <link rel="stylesheet" href="style.css?v=202612031500" />
 </head>
 <body class="intro-on">
   <!-- ===================== INTRO SPLASH ===================== -->
-  <div class="splash" id="splash" role="button" tabindex="0" aria-label="Enter site">
+  <div class="splash" id="splash" data-flashlight role="button" tabindex="0" aria-label="Enter site">
     <div class="splash-inner">
       <div class="splash-avatar">
         <!-- uses the same avatar.png as the sidebar -->
@@ -66,11 +66,11 @@
       <a href="#skills"><span>🛠️</span>Skills</a>
       <a href="#about"><span>🧑🏻‍💻</span>About Me</a>
       <a href="#contact"><span>💡</span>Contact</a>
-      <button class="theme-toggle" id="themeToggle" aria-label="Switch to light mode" title="Switch to light mode">☀</button>
+      <span class="top-actions"><button class="theme-toggle flash-toggle" id="flashToggle" aria-label="Flashlight mode" aria-pressed="true">🔦</button><button class="theme-toggle" id="themeToggle" aria-label="Switch to light mode" title="Switch to light mode">☀</button></span>
     </nav>
 
     <!-- ===== HERO: cutting-mat desk ===== -->
-    <section class="mat" id="top">
+    <section class="mat" id="top" data-flashlight>
       <!-- ✏️ put your own photos in a "photos" folder as 1.jpg … 3.jpg -->
       <figure class="polaroid" style="--x:9%;--y:4%;--r:-4deg;--ph:url(photos/1.jpg);--fb:linear-gradient(135deg,#d6c7b0,#8a7a66)">
         <div class="photo"></div><figcaption>that's me :)</figcaption>
@@ -320,6 +320,7 @@
     </main>
   </div>
 
-  <script src="script.js?v=202612031200"></script>
+  <script src="script.js?v=202612031500"></script>
+  <script src="flashlight.js?v=202612031500"></script>
 </body>
 </html>
