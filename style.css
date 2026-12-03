@@ -504,3 +504,39 @@ body.flash-on [data-flashlight] { cursor: none; }
 /* pull the hero up under the bar so the grid shows through the glass */
 .mat { margin-top: calc(-1 * var(--top)); height: 100vh; }
 @media (max-width: 900px) { .mat { height: calc(78vh + var(--top)); } }
+/* ===== Intro glass break (shatter.js): a little shake, cracks, then soft falling pieces ===== */
+.splash.glass-shake { animation: glass-shake .45s cubic-bezier(.36,.07,.19,.97); }
+@keyframes glass-shake {
+  0%   { translate: 0 0; rotate: 0deg; }
+  10%  { translate: -4px 1px; rotate: calc(var(--tilt) * -1); }
+  24%  { translate: 3px -1px; rotate: var(--tilt); }
+  40%  { translate: -2px 1px; rotate: calc(var(--tilt) * -.5); }
+  58%  { translate: 1px 0; rotate: calc(var(--tilt) * .3); }
+  78%  { translate: -1px 0; rotate: 0deg; }
+  100% { translate: 0 0; rotate: 0deg; }
+}
+.glass-cracks { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 8; pointer-events: none; }
+.glass-cracks path {
+  fill: none; stroke: rgba(255,255,255,.45); stroke-width: 1; stroke-linejoin: bevel;
+  stroke-dasharray: 1; stroke-dashoffset: 1; animation: crack-draw .4s ease-out forwards;
+  filter: drop-shadow(0 0 1px rgba(255,255,255,.35));
+}
+@keyframes crack-draw { to { stroke-dashoffset: 0; } }
+.glass-flash {
+  position: absolute; inset: 0; z-index: 8; pointer-events: none;
+  background: radial-gradient(circle at var(--hx) var(--hy), rgba(255,255,255,.18), transparent 140px);
+  animation: glass-fade .5s ease-out forwards;
+}
+.glass-ripple {
+  position: absolute; z-index: 8; width: 40px; height: 40px; margin: -20px 0 0 -20px; pointer-events: none;
+  border-radius: 50%; border: 1px solid rgba(255,255,255,.35);
+  animation: glass-ripple .55s ease-out forwards;
+}
+@keyframes glass-fade { to { opacity: 0; } }
+@keyframes glass-ripple { to { scale: 5; opacity: 0; border-width: .5px; } }
+.glass-layer { position: fixed; inset: 0; z-index: 100; pointer-events: none; }
+.glass-shard { position: absolute !important; inset: 0; transition: none !important; animation: none !important; box-shadow: none !important; translate: none !important; rotate: none !important; }
+.glass-shard .ch { animation: none !important; opacity: 1 !important; transform: rotate(var(--rot, 0deg)) !important; }
+.glass-shard .splash-avatar, .glass-shard .splash-role, .glass-shard .splash-hint { animation: none !important; opacity: 1; }
+.glass-shard .glass-flash { display: none; }
+.glass-shard .glass-cracks path { animation: none; stroke-dashoffset: 0; }

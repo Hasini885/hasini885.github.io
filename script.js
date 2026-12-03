@@ -17,18 +17,24 @@
   });
 
   let done = false;
-  const enter = () => {
+  const enter = (e) => {
     if (done) return;
     done = true;
-    splash.classList.add("gone");
-    document.body.classList.remove("intro-on");
-    window.scrollTo(0, 0);
-    setTimeout(() => splash.remove(), 1100);
+    const show = () => { document.body.classList.remove("intro-on"); window.scrollTo(0, 0); };
+    if (window.shatter) {
+      // glass break: shake + crack where it was hit, then the pieces fall away
+      window.shatter(splash, e && e.clientX, e && e.clientY, () => { show(); splash.remove(); });
+    } else {
+      // reduced motion: the plain slide up
+      splash.classList.add("gone");
+      show();
+      setTimeout(() => splash.remove(), 1100);
+    }
     ["wheel", "touchmove", "keydown"].forEach((ev) => window.removeEventListener(ev, enter));
   };
 
-  const auto = setTimeout(enter, 3200);
-  splash.addEventListener("click", () => { clearTimeout(auto); enter(); });
+  const auto = setTimeout(() => enter(), 3200);
+  splash.addEventListener("click", (e) => { clearTimeout(auto); enter(e); });
   ["wheel", "touchmove", "keydown"].forEach((ev) => window.addEventListener(ev, enter, { passive: true }));
 })();
 
